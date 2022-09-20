@@ -9,7 +9,7 @@ echo ============================== <BR>
 echo Windows Optimization Pack <BR>
 echo ============================== <BR> 
 powershell -command Invoke-WebRequest 'https://github.com/Marvin700/Windows-Optimisation-Pack/archive/refs/heads/main.zip' <BR>
--OutFile <BR>.\Windows_Optimisation_Pack-main.zip <BR>
+-OutFile .\Windows_Optimisation_Pack-main.zip <BR>
 powershell -command Expand-Archive '.\Windows_Optimisation_Pack-main.zip' ./ <BR>
 powershell -command Remove-Item -Path C:\Windows_Optimisation_Pack -Force -Recurse <BR>
 powershell -command Move-Item -Path .\Windows_Optimisation_Pack-main\ -Destination C:\Windows_Optimisation_Pack"\ <BR>
