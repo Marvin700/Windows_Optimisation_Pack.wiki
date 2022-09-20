@@ -1,2 +1,0 @@
-Sophia Script
-https://github.com/farag2/Sophia-Script-for-Windows
