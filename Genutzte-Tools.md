@@ -3,3 +3,4 @@ WinGet         - https://learn.microsoft.com/de-de/windows/package-manager/winge
 O&O ShutUp10   - https://www.oo-software.com/de/shutup10  <BR>
 FR33THY        - https://www.youtube.com/c/FR33THY/videos  <BR>
 Autoruns       - https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns
+Take Ownership - https://takeownership.de.softonic.com/
