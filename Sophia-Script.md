@@ -1,4 +1,4 @@
-# Turn off the diagnostics tracking scheduled tasks
+-- Turn off the diagnostics tracking scheduled tasks
 ScheduledTasks -Disable
 
 # Uninstall UWP apps using the pop-up dialog box
